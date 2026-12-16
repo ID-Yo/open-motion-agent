@@ -47,3 +47,5 @@ Open the clone in your editor and give your coding agent a concrete task:
 For a new video, start with the [brief template](NEW_VIDEO_BRIEF_TEMPLATE.md). Pick a renderer, create an independent example folder, storyboard each beat with exact times, and check the output against the [design review guide](DESIGN_REVIEW.md).
 
 See the [toolkit guide](TOOLKIT.md) for Node-based examples and [troubleshooting](TROUBLESHOOTING.md) for installation or browser errors.
+
+For detailed tool selection and project instructions, use the [agent handbook](AGENT_HANDBOOK.md) and [practical use cases](USE_CASES.md).

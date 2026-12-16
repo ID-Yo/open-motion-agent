@@ -30,3 +30,5 @@ For another composition, keep `index.html`, `package.json` and `package-lock.jso
 Declare the composition ID, size, duration and frame rate on the root element. Register a finite paused timeline in `window.__timelines[compositionId]`. Drive frame state from time and keep assets local. The launcher supports local `preview` and `stop` commands in addition to the commands above.
 
 Run `python -m unittest discover -s tests -v` for the launcher and FFmpeg verification tests.
+
+For timeline authoring, GSAP patterns and visual checks, see the [agent handbook](AGENT_HANDBOOK.md#hyperframes-and-gsap--html-composition-and-seekable-transitions).

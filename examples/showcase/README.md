@@ -41,3 +41,5 @@ Open the repository and ask Codex to read AGENTS.md and this README. Keep the so
 Line Art: https://github.com/JDhruv14/line-art-animation at c43d698913cf0ad44f984c7ae14c5348010594d3, adapted gait math, original license included. All remaining artwork, scene code and text in this showcase were authored for Motion Studio. No third-party fonts, media, trademarks or private assets are bundled.
 
 Generated MP4s are ignored by Git and can be reproduced locally.
+
+See the [agent guide to SVG scenes and still export](../../docs/AGENT_HANDBOOK.md#native-svg-playwright-and-still-images).
