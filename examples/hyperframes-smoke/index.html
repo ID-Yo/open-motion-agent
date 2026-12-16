@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Motion Agent — HyperFrames local smoke test</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="film" data-composition-id="motion-smoke" data-width="1280" data-height="720" data-duration="4" data-fps="24">
+  <svg xmlns="http://www.w3.org/2000/svg" id="stage" viewBox="0 0 1280 720" role="img" aria-label="Vector card moves into a bright accent ring">
+    <defs><linearGradient id="accent"><stop stop-color="#5AB9FF"/><stop offset="1" stop-color="#68F6BC"/></linearGradient></defs>
+    <rect width="1280" height="720" fill="#07131C"/>
+    <circle id="aura" cx="630" cy="360" r="0" fill="none" stroke="#39D8AF" stroke-width="5" opacity=".52"/>
+    <path d="M120 570H1160" stroke="#284A55" stroke-width="3"/>
+    <g id="card"><rect x="380" y="230" width="520" height="270" rx="32" fill="#142832" stroke="url(#accent)" stroke-width="5"/>
+      <text x="430" y="335" font-size="59" font-weight="800" fill="#FFFFFF">OPEN</text>
+      <text x="430" y="405" font-size="59" font-weight="800" fill="#68F6BC">MOTION</text></g>
+    <text id="subtitle" x="640" y="622" font-size="35" text-anchor="middle" fill="#D2E9EE">LOCAL · VECTOR · HYPERFRAMES</text>
+    <rect id="progress" x="120" y="568" width="0" height="5" fill="#68F6BC"/>
+  </svg>
+</div>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script>window.__timelines=window.__timelines||{};</script>
+<script src="main.js"></script>
+</body></html>
