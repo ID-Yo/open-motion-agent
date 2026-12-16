@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Motion Agent | Showcase</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10141c;color:#e7eaf0;font:15px Arial,sans-serif}main{width:min(1200px,96vw);margin:20px auto}h1{font-size:22px;margin:0 0 12px}.stage{display:block;width:100%;aspect-ratio:16/9;background:#111;border:1px solid #333;border-radius:8px}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}button,select{padding:9px 13px;background:#232a35;color:white;border:1px solid #525b68;border-radius:5px;font:inherit}input[type=range]{flex:1;min-width:150px}small{display:block;margin-top:12px;color:#afb7c5;line-height:1.5}body.render{overflow:hidden}body.render main{width:100vw;margin:0}body.render .stage{width:100vw;height:100vh;border:0;border-radius:0}body.render h1,body.render .controls,body.render small{display:none}
+</style>
+</head>
+<body><main>
+<h1>Open Motion Agent / three runnable examples</h1>
+<svg id="stage" class="stage" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animation preview"></svg>
+<div class="controls"><label for="demo">Example</label><select id="demo"><option value="courier">01 Night delivery</option><option value="request">02 Request to result</option><option value="aura">03 AURA product reveal</option></select><button id="play">Play</button><label for="time">Time</label><input id="time" type="range" min="0" max="12" step="0.0416666667" value="0"><output id="readout">0.00 / 12 s</output></div>
+<small>All scenes are original, silent, local SVG/JavaScript. Scrub or play; no web service or npm install is needed for this browser preview. Export via scripts/render_showcase.py.</small>
+</main>
+<script src="runtime.js"></script>
+<script src="courier.js"></script>
+<script src="request.js"></script>
+<script src="aura.js"></script>
+<script>
+(function(){
+ const select=document.getElementById('demo'),slider=document.getElementById('time'),play=document.getElementById('play'),readout=document.getElementById('readout'),stage=document.getElementById('stage');
+ let active='courier',position=0,playing=false,origin=0,raf=0;
+ window.demoIds=Object.keys(window.scenes);
+ window.renderAt=function(t){position=Math.max(0,Math.min(12,Number(t)||0));stage.innerHTML=window.scenes[active](position);slider.value=position;readout.textContent=position.toFixed(2)+' / 12 s';};
+ function pause(){playing=false;cancelAnimationFrame(raf);play.textContent='Play';}
+ window.selectDemo=function(id){if(!Object.hasOwn(window.scenes,id))throw Error('Unknown demo '+id);pause();active=id;select.value=id;window.renderAt(0);};
+ function tick(now){if(!playing)return;window.renderAt((now-origin)/1000);if(position>=12){pause();return;}raf=requestAnimationFrame(tick);}
+ select.onchange=()=>window.selectDemo(select.value);slider.oninput=()=>{pause();window.renderAt(+slider.value);};
+ play.onclick=()=>{if(playing){pause();return;}if(position>=12)window.renderAt(0);playing=true;play.textContent='Pause';origin=performance.now()-position*1000;raf=requestAnimationFrame(tick);};
+ const requested=new URLSearchParams(location.search).get('demo');window.selectDemo(window.demoIds.includes(requested)?requested:'courier');
+})();
+</script>
+</body></html>
