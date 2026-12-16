@@ -14,3 +14,5 @@ python scripts/hyperframes.py --project examples/hyperframes-smoke render --outp
 Expected output: `examples/hyperframes-smoke/renders/hyperframes-smoke.mp4` and `*.qa.json`; the browser check is written to `qa/hyperframes-check.json`. **Visual inspection still required.** No audio and no remote API usage.
 
 The pinned HyperFrames and GSAP dependencies are installed into this example by npm.
+
+See the [agent guide to HyperFrames and seekable GSAP timelines](../../docs/AGENT_HANDBOOK.md#hyperframes-and-gsap--html-composition-and-seekable-transitions).

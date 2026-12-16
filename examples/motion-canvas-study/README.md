@@ -14,3 +14,5 @@ Show how motion draws a viewer's eye along a path in a silent, 16:9 teaching ins
 | 0.35–1.95 s | Advance the dot and draw the line together. |
 | 1.95–2.30 s | Fade out the first caption, replace it at zero opacity and fade in the second caption. |
 | 2.30–3.00 s | Hold the destination and closing caption. |
+
+See the [agent guide to Motion Canvas authoring and export](../../docs/AGENT_HANDBOOK.md#motion-canvas--code-first-scenes-and-timing).
