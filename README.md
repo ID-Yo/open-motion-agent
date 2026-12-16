@@ -6,13 +6,13 @@ The render pipeline uses local command-line dependencies: Python, Chromium and F
 
 ## Watch before installing
 
-| Video | What to look for | Playback |
+| Animated preview | What to look for | Full video |
 | --- | --- | --- |
-| Animation Toolkit · 3 s | An ink character walks past a hand-drawn panel while a seeded impact and a projected 3D object animate independently. | [Watch MP4](https://raw.githubusercontent.com/ID-Yo/open-motion-agent/main/media/demos/animation-toolkit.mp4) · [GitHub file](media/demos/animation-toolkit.mp4) |
-| Motion Canvas · 3 s | A moving dot draws a line, changes the caption and holds the destination for reading. | [Watch MP4](https://raw.githubusercontent.com/ID-Yo/open-motion-agent/main/media/demos/motion-canvas.mp4) · [GitHub file](media/demos/motion-canvas.mp4) |
-| HyperFrames · 4 s | An SVG title card enters on a GSAP timeline with a ring accent, subtitle and progress line. | [Watch MP4](https://raw.githubusercontent.com/ID-Yo/open-motion-agent/main/media/demos/hyperframes.mp4) · [GitHub file](media/demos/hyperframes.mp4) |
+| **Animation Toolkit · 3 s**<br>![Ink character walking, an impact burst and a rotating wireframe](media/demos/animation-toolkit.gif) | An ink character walks past a hand-drawn panel while a seeded impact and a projected 3D object animate independently. | [Download MP4](https://raw.githubusercontent.com/ID-Yo/open-motion-agent/main/media/demos/animation-toolkit.mp4) · [GitHub file](media/demos/animation-toolkit.mp4) |
+| **Motion Canvas · 3 s**<br>![A dot draws a line and the instruction changes](media/demos/motion-canvas.gif) | A moving dot draws a line, changes the caption and holds the destination for reading. | [Download MP4](https://raw.githubusercontent.com/ID-Yo/open-motion-agent/main/media/demos/motion-canvas.mp4) · [GitHub file](media/demos/motion-canvas.mp4) |
+| **HyperFrames · 4 s**<br>![An SVG title card enters with a ring and a progress line](media/demos/hyperframes.gif) | An SVG title card enters on a GSAP timeline with a ring accent, subtitle and progress line. | [Download MP4](https://raw.githubusercontent.com/ID-Yo/open-motion-agent/main/media/demos/hyperframes.mp4) · [GitHub file](media/demos/hyperframes.mp4) |
 
-All three previews are silent H.264. If your browser downloads the video, open the downloaded MP4 in its built-in player. The [demo manifest](media/demos/README.md) records how each clip was rendered.
+The animations above play on this page. Download the silent H.264 MP4s for the original resolution and frame rate. The [demo manifest](media/demos/README.md) records how each clip was rendered.
 
 ## What you can make
 

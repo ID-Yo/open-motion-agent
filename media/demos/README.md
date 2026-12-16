@@ -8,4 +8,4 @@ These are the small public previews linked from the root README. They were rende
 | [motion-canvas.mp4](motion-canvas.mp4) | `python scripts/render_motion_canvas.py` | 960×540 · 30 fps · 90 frames · 3 s |
 | [hyperframes.mp4](hyperframes.mp4) | `python scripts/hyperframes.py --project examples/hyperframes-smoke render --output renders/hyperframes-smoke.mp4` | 1280×720 · 24 fps · 96 frames · 4 s |
 
-Use [the toolkit setup](../../docs/TOOLKIT.md) or [the HyperFrames setup](../../docs/HYPERFRAMES.md) as appropriate. These MP4s passed FFprobe checks, full FFmpeg decode and inspection of five sampled frames per clip. The ordinary output directories remain Git-ignored. These three named preview files are intentionally tracked.
+Use [the toolkit setup](../../docs/TOOLKIT.md) or [the HyperFrames setup](../../docs/HYPERFRAMES.md) as appropriate. These MP4s passed FFprobe checks, full FFmpeg decode and inspection of five sampled frames per clip. The ordinary output directories remain Git-ignored. The three original MP4s and their smaller animated GIF previews are intentionally tracked. The GIFs are downscaled from the MP4s for inline playback on GitHub.
